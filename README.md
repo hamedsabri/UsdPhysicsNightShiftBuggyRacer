@@ -20,6 +20,10 @@ plays back in any USD viewer.
 ![The buggy scattering marbles past the start gate](images/marbles.jpg) ![The buggy on the seesaw](images/seesaw.jpg) ![The buggy leaving the seesaw beside the chain of dominoes](images/dominoes.jpg)
 ![The buggy ploughing through the skittles](images/skittles.jpg) ![The buggy driving into the block tower](images/tower.jpg) ![Physics Debug](images/debug_macos.png)
 
+## Demo Video
+
+[Watch](https://youtu.be/cEQAxabaC6I?si=hSVcGl7K0rKFn3Pj)
+
 ## Get the scene
 
 | | |
