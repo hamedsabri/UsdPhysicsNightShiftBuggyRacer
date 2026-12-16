@@ -17,10 +17,8 @@ writes the resulting motion back into USD, where it can be baked to keyframes. B
 simulation is deterministic, every run produces exactly the same result, and the baked animation
 plays back in any USD viewer.
 
-| | | |
-|:-:|:-:|:-:|
-| ![The buggy scattering marbles past the start gate](images/marbles.jpg) | ![The buggy on the seesaw](images/seesaw.jpg) | ![The buggy leaving the seesaw beside the chain of dominoes](images/dominoes.jpg) |
-| ![The buggy ploughing through the skittles](images/skittles.jpg) | ![The buggy driving into the block tower](images/tower.jpg) | |
+![The buggy scattering marbles past the start gate](images/marbles.jpg) ![The buggy on the seesaw](images/seesaw.jpg) ![The buggy leaving the seesaw beside the chain of dominoes](images/dominoes.jpg)
+![The buggy ploughing through the skittles](images/skittles.jpg) ![The buggy driving into the block tower](images/tower.jpg) ![Physics Debug](images/debug_macos.png)
 
 ## Get the scene
 
