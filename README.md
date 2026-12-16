@@ -30,6 +30,8 @@ plays back in any USD viewer.
 `NightShift.usdz` is stored with [Git LFS](https://git-lfs.com), you need to run `git lfs install` before
 cloning.
 
+You can also get the scene via [Hugging Face hub](https://huggingface.co/datasets/home3d2001/OpenUsd_Physics_Showcase/tree/main/openusd-physics-showcase/night_shift)
+
 ## The course
 
 The buggy takes on these obstacles in order:
