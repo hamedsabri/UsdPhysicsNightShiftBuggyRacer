@@ -500,6 +500,906 @@ def Xform "NightShift" (
                                 )
                                 {
                                 }
+
+                                over "front_cardan_shaft_2"
+                                {
+                                    over "front_cardan_shaft_2_suspension_part_1_0"
+                                    {
+                                        over "front_cardan_shaft_2_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_cardan_shaft_1"
+                                {
+                                    over "front_cardan_shaft_1_suspension_part_1_0"
+                                    {
+                                        over "front_cardan_shaft_1_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_4_2"
+                                {
+                                    over "rear_link_4_2_suspension_part_2_0"
+                                    {
+                                        over "rear_link_4_2_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_steering_part_1"
+                                {
+                                    over "front_steering_part_1_suspension_part_1_0"
+                                    {
+                                        over "front_steering_part_1_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_steering_part_2"
+                                {
+                                    over "front_steering_part_2_suspension_part_1_0"
+                                    {
+                                        over "front_steering_part_2_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_axle"
+                                {
+                                    over "Object_20"
+                                    {
+                                        over "front_axle_suspension_part_1_0"
+                                        {
+                                            over "front_axle_suspension_part_1_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "front_steering_part_4"
+                                {
+                                    over "front_steering_part_4_suspension_part_1_0"
+                                    {
+                                        over "front_steering_part_4_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_steering_part_3"
+                                {
+                                    over "front_steering_part_3_suspension_part_1_0"
+                                    {
+                                        over "front_steering_part_3_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_axle"
+                                {
+                                    over "Object_27"
+                                    {
+                                        over "rear_axle_suspension_part_2_0"
+                                        {
+                                            over "rear_axle_suspension_part_2_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_1"
+                                {
+                                    over "front_right_suspension_part_1_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_1_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_3"
+                                {
+                                    over "front_right_suspension_part_3_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_4"
+                                {
+                                    over "front_right_suspension_part_4_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_4_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_stabilization_part_2"
+                                {
+                                    over "front_stabilization_part_2_suspension_part_3_0"
+                                    {
+                                        over "front_stabilization_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_2"
+                                {
+                                    over "front_right_suspension_part_2_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_5"
+                                {
+                                    over "front_right_suspension_part_5_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_5_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_stabilization_part_3"
+                                {
+                                    over "front_stabilization_part_3_suspension_part_3_0"
+                                    {
+                                        over "front_stabilization_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_stabilization_part_2"
+                                {
+                                    over "rear_stabilization_part_2_suspension_part_3_0"
+                                    {
+                                        over "rear_stabilization_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_stabilization_part_3"
+                                {
+                                    over "rear_stabilization_part_3_suspension_part_3_0"
+                                    {
+                                        over "rear_stabilization_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_left_suspension_part_1"
+                                {
+                                    over "front_left_suspension_part_1_suspension_part_3_0"
+                                    {
+                                        over "front_left_suspension_part_1_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_left_suspension_part_3"
+                                {
+                                    over "front_left_suspension_part_3_suspension_part_3_0"
+                                    {
+                                        over "front_left_suspension_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_left_suspension_part_2"
+                                {
+                                    over "front_left_suspension_part_2_suspension_part_3_0"
+                                    {
+                                        over "front_left_suspension_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_left_suspension_part_5"
+                                {
+                                    over "front_left_suspension_part_5_suspension_part_3_0"
+                                    {
+                                        over "front_left_suspension_part_5_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_right_suspension_part_1"
+                                {
+                                    over "rear_right_suspension_part_1_suspension_part_3_0"
+                                    {
+                                        over "rear_right_suspension_part_1_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_right_suspension_part_3"
+                                {
+                                    over "rear_right_suspension_part_3_suspension_part_3_0"
+                                    {
+                                        over "rear_right_suspension_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_right_suspension_part_2"
+                                {
+                                    over "rear_right_suspension_part_2_suspension_part_3_0"
+                                    {
+                                        over "rear_right_suspension_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_right_suspension_part_5"
+                                {
+                                    over "rear_right_suspension_part_5_suspension_part_3_0"
+                                    {
+                                        over "rear_right_suspension_part_5_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_1"
+                                {
+                                    over "rear_left_suspension_part_1_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_1_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_3"
+                                {
+                                    over "rear_left_suspension_part_3_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_3_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_4"
+                                {
+                                    over "rear_left_suspension_part_4_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_4_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_2"
+                                {
+                                    over "rear_left_suspension_part_2_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_2_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_5"
+                                {
+                                    over "rear_left_suspension_part_5_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_5_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "_"
+                                {
+                                    over "__suspension_part_3_0"
+                                    {
+                                        over "__suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_cardan_shaft_2"
+                                {
+                                    over "rear_cardan_shaft_2_suspension_part_2_0"
+                                    {
+                                        over "rear_cardan_shaft_2_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_stabilization_part_4"
+                                {
+                                    over "front_stabilization_part_4_suspension_part_3_0"
+                                    {
+                                        over "front_stabilization_part_4_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_stabilization_part_1"
+                                {
+                                    over "rear_stabilization_part_1_suspension_part_3_0"
+                                    {
+                                        over "rear_stabilization_part_1_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_stabilization_part_4"
+                                {
+                                    over "rear_stabilization_part_4_suspension_part_3_0"
+                                    {
+                                        over "rear_stabilization_part_4_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_cardan_shaft_1"
+                                {
+                                    over "rear_cardan_shaft_1_suspension_part_2_0"
+                                    {
+                                        over "rear_cardan_shaft_1_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "windshield"
+                                {
+                                    over "Object_86"
+                                    {
+                                        over "windshield_light_and_glass_0"
+                                        {
+                                            over "windshield_light_and_glass_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "willys_base"
+                                {
+                                    over "Object_89"
+                                    {
+                                        over "willys_base_base_0"
+                                        {
+                                            over "willys_base_base_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+
+                                        over "willys_base_light_and_glass_0"
+                                        {
+                                            over "willys_base_light_and_glass_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+
+                                        over "willys_base_suspension_part_3_0"
+                                        {
+                                            over "willys_base_suspension_part_3_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+
+                                        over "willys_base_suspension_part_1_0"
+                                        {
+                                            over "willys_base_suspension_part_1_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+
+                                        over "willys_base_suspension_part_2_0"
+                                        {
+                                            over "willys_base_suspension_part_2_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "steering_wheel"
+                                {
+                                    over "steering_wheel_base_0"
+                                    {
+                                        over "steering_wheel_base_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_3_1"
+                                {
+                                    over "front_link_3_1_suspension_part_1_0"
+                                    {
+                                        over "front_link_3_1_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_3_2"
+                                {
+                                    over "front_link_3_2_suspension_part_1_0"
+                                    {
+                                        over "front_link_3_2_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_4_1"
+                                {
+                                    over "front_link_4_1_suspension_part_1_0"
+                                    {
+                                        over "front_link_4_1_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_4_2"
+                                {
+                                    over "front_link_4_2_suspension_part_1_0"
+                                    {
+                                        over "front_link_4_2_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_2_1"
+                                {
+                                    over "Object_106"
+                                    {
+                                        over "front_link_2_1_suspension_part_1_0"
+                                        {
+                                            over "front_link_2_1_suspension_part_1_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "front_link_2_2"
+                                {
+                                    over "Object_109"
+                                    {
+                                        over "front_link_2_2_suspension_part_1_0"
+                                        {
+                                            over "front_link_2_2_suspension_part_1_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "front_link_1_1"
+                                {
+                                    over "front_link_1_1_suspension_part_1_0"
+                                    {
+                                        over "front_link_1_1_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_link_1_2"
+                                {
+                                    over "front_link_1_2_suspension_part_1_0"
+                                    {
+                                        over "front_link_1_2_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_steering_part_1"
+                                {
+                                    over "rear_steering_part_1_suspension_part_2_0"
+                                    {
+                                        over "rear_steering_part_1_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_steering_part_2"
+                                {
+                                    over "rear_steering_part_2_suspension_part_2_0"
+                                    {
+                                        over "rear_steering_part_2_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_steering_part_4"
+                                {
+                                    over "rear_steering_part_4_suspension_part_2_0"
+                                    {
+                                        over "rear_steering_part_4_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_steering_part_3"
+                                {
+                                    over "rear_steering_part_3_suspension_part_2_0"
+                                    {
+                                        over "rear_steering_part_3_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_2_1"
+                                {
+                                    over "rear_link_2_1_suspension_part_2_0"
+                                    {
+                                        over "rear_link_2_1_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_2_2"
+                                {
+                                    over "rear_link_2_2_suspension_part_2_0"
+                                    {
+                                        over "rear_link_2_2_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_1_1"
+                                {
+                                    over "rear_link_1_1_suspension_part_2_0"
+                                    {
+                                        over "rear_link_1_1_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_1_2"
+                                {
+                                    over "rear_link_1_2_suspension_part_2_0"
+                                    {
+                                        over "rear_link_1_2_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_3_1"
+                                {
+                                    over "Object_132"
+                                    {
+                                        over "rear_link_3_1_suspension_part_2_0"
+                                        {
+                                            over "rear_link_3_1_suspension_part_2_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_3_2"
+                                {
+                                    over "Object_135"
+                                    {
+                                        over "rear_link_3_2_suspension_part_2_0"
+                                        {
+                                            over "rear_link_3_2_suspension_part_2_0" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                            }
+                                        }
+                                    }
+                                }
+
+                                over "rear_link_4_1"
+                                {
+                                    over "rear_link_4_1_suspension_part_2_0"
+                                    {
+                                        over "rear_link_4_1_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "seats"
+                                {
+                                    over "seats_seat_mat_0"
+                                    {
+                                        over "seats_seat_mat_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring169"
+                                {
+                                    over "Spring169_springs_0"
+                                    {
+                                        over "Spring169_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring170"
+                                {
+                                    over "Spring170_springs_0"
+                                    {
+                                        over "Spring170_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring171"
+                                {
+                                    over "Spring171_springs_0"
+                                    {
+                                        over "Spring171_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring172"
+                                {
+                                    over "Spring172_springs_0"
+                                    {
+                                        over "Spring172_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring173"
+                                {
+                                    over "Spring173_springs_0"
+                                    {
+                                        over "Spring173_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring174"
+                                {
+                                    over "Spring174_springs_0"
+                                    {
+                                        over "Spring174_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring175"
+                                {
+                                    over "Spring175_springs_0"
+                                    {
+                                        over "Spring175_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "Spring176"
+                                {
+                                    over "Spring176_springs_0"
+                                    {
+                                        over "Spring176_springs_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "front_right_suspension_part_006"
+                                {
+                                    over "front_right_suspension_part_006_suspension_part_3_0"
+                                    {
+                                        over "front_right_suspension_part_006_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+
+                                over "rear_left_suspension_part_006"
+                                {
+                                    over "rear_left_suspension_part_006_suspension_part_3_0"
+                                    {
+                                        over "rear_left_suspension_part_006_suspension_part_3_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
                             }
                         }
                     }
@@ -1080,6 +1980,27 @@ def Xform "NightShift" (
                                 )
                                 {
                                 }
+
+                                over "rear_left_wheel"
+                                {
+                                    over "rear_left_wheel_wheels_0"
+                                    {
+                                        over "rear_left_wheel_wheels_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+
+                                    over "rear_left_wheel_suspension_part_2_0"
+                                    {
+                                        over "rear_left_wheel_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
                             }
                         }
                     }
@@ -1655,6 +2576,27 @@ def Xform "NightShift" (
                                 )
                                 {
                                 }
+
+                                over "rear_right_wheel"
+                                {
+                                    over "rear_right_wheel_wheels_0"
+                                    {
+                                        over "rear_right_wheel_wheels_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+
+                                    over "rear_right_wheel_suspension_part_2_0"
+                                    {
+                                        over "rear_right_wheel_suspension_part_2_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
                             }
                         }
                     }
@@ -2135,6 +3077,27 @@ def Xform "NightShift" (
                                 )
                                 {
                                 }
+
+                                over "front_right_wheel"
+                                {
+                                    over "front_right_wheel_wheels_0"
+                                    {
+                                        over "front_right_wheel_wheels_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+
+                                    over "front_right_wheel_suspension_part_1_0"
+                                    {
+                                        over "front_right_wheel_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
                             }
                         }
                     }
@@ -2614,6 +3577,27 @@ def Xform "NightShift" (
                                     active = false
                                 )
                                 {
+                                }
+
+                                over "front_left_wheel"
+                                {
+                                    over "front_left_wheel_wheels_0"
+                                    {
+                                        over "front_left_wheel_wheels_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+
+                                    over "front_left_wheel_suspension_part_1_0"
+                                    {
+                                        over "front_left_wheel_suspension_part_1_0" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
                                 }
                             }
                         }
