@@ -28,8 +28,8 @@ plays back in any USD viewer.
 
 | | |
 |---|---|
-| [**Simulation scene**](NightShift.usda) | The live physics set-up: rigid bodies, colliders, joints and the buggy's drive settings. Press play to simulate it. Requires [OpenUsdEditor](https://openusd-editor.com) with the Box3D plugin. It loads its models and textures from the `assets` folder.|
-| [**Baked simulation**](NightShift.usdz) | The same run baked to keyframes, with the cameras, in one self-contained file. Plays in any USD viewer; no physics engine needed. |
+| [**Simulation scene**](NightShift.usda) | The live physics set-up: rigid bodies, colliders, joints and the buggy's drive settings. Press play to simulate it. Requires [OpenUsdEditor](https://openusd-editor.com) with the Box3D plugin.|
+| [**Baked simulation**](NightShift.usdz) | The same simulation, baked into keyframes and saved as a self-contained USDZ file. It plays in any USD viewer, with no physics engine required. |
 
 `NightShift.usdz` is stored with [Git LFS](https://git-lfs.com), you need to run `git lfs install` before
 cloning.
